@@ -1,0 +1,4 @@
+pymongo
+sentence-transformers
+streamlit
+torch
